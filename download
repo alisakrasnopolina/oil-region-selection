@@ -1,0 +1,23 @@
+# Python environments and generated caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Downloaded datasets: use download_data.py
+data/*.csv
+data/*.part
+
+# Local settings and credentials
+.env
+.env.*
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
